@@ -6,7 +6,7 @@ Aplicação Full Stack desenvolvida com Spring Boot (API RESTful, Spring Data JP
 - Matheus Henrique da Silva Ferreira
 
 ## Vídeo de Demonstração
-- [Assista à demonstração no YouTube / Google Drive](COLE_AQUI_O_LINK_DO_VIDEO)
+- [Assista à demonstração no YouTube / Google Drive] https://drive.google.com/drive/folders/1KT9iQB0WE7SDTQTOI5gKmyroq7BTQ3c-?usp=sharing
 
 ---
 
